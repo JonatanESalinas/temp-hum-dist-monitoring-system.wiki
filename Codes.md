@@ -21,3 +21,15 @@ import adafruit_dht
 import signal
 import sys
 ```
+Ahora se configuran los GPIO que serán usados para los sensores utilizados para este proyecto:
+```python
+GPIO.setwarnings(True)
+GPIO.setmode(GPIO.BCM)
+```
+Se utilizaron el GPIO 24 para el Trigger del HC-SR04, el GPIO 24 para el Echo del HC-SR04, el GPIO 17 para el sensor DHT11 y el GPIO 4 para el reset de la pantalla OLED:
+```python
+pinTrigger = 18
+pinEcho = 24
+dhtDevice = adafruit_dht.DHT11(board.D17, use_pulseio=False)
+oled_reset = digitalio.DigitalInOut(board.D4)
+```
