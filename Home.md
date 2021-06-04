@@ -46,8 +46,7 @@ Si el usuario presiona el botón "Detener", se detendrá el despliegue de los da
 **Secuencia de configuración de la app Blynk**
 Además del despliegue de los datos en la interfaz de usuario, el sistema actualiza cada 10 segundos el dato de cada variable en un dashboard para IoT, propio de la app para smartphones "Blynk". Para acceder a esta característica, el usuario debe descargar en su celular esta app:
 
-
-
+![blynk_logo](https://user-images.githubusercontent.com/38736789/120869998-6611b900-c55d-11eb-81ba-aab97569adc3.png)
 
 Una vez descargada, debe ingresar en ella el token: `LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw`. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
 
