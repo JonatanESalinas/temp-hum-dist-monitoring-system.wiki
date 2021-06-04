@@ -24,7 +24,7 @@ Sergio Alonso Saldaña Millán    A01731958
 
 Al ejecutar el programa mediante el comando en la terminal: `python3 mainRiego.py`, es posible observar que se despliega la siguiente interfaz de usuario:
 
-
+![interfaz1](https://user-images.githubusercontent.com/38736789/120731498-5df84180-c4a9-11eb-90d8-6aef5fea03f2.png)
 
 Al presionar el botón "Temperatura", "Humedad" o "Nivel de agua"; el usuario puede observar que se comienzan a desplegar los datos de dicha variable cada segundo en la tabla de la interfaz, como se muestra en el siguiente ejemplo:
 
