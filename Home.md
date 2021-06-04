@@ -26,12 +26,12 @@ Al ejecutar el programa mediante el comando en la terminal: `python3 mainRiego.p
 
 ![interfaz1](https://user-images.githubusercontent.com/38736789/120731498-5df84180-c4a9-11eb-90d8-6aef5fea03f2.png)
 
-Al presionar el botón "Temperatura", "Humedad" o "Nivel de agua"; el usuario puede observar que se comienzan a desplegar los datos de dicha variable cada segundo en la tabla de la interfaz, como se muestra en el siguiente ejemplo:
+Al presionar el botón "Temperatura", "Humedad" o "Nivel de agua"; el usuario puede observar que se comienzan a desplegar los datos de dicha variable cada segundo en la tabla de la interfaz. Por ejemplo, si se presiona el botón de Temperatura, comienzan a deplegar los datos de esta variable, como se muestra en el siguiente ejemplo:
 
 ![interfaz2](https://user-images.githubusercontent.com/38736789/120731580-8d0eb300-c4a9-11eb-849f-48f4605d627e.png)
 
 La tabla posee tres columnas: La primera en donde se despliega el valor del sensor, la segunda que despliega la fecha, y la tercera que mmuestra la hora
-de la medición. De la misma forma, el usuario será capaz de visualizar cada medición en la pantalla OLED conectada a la Raspberry Pi, así como se muestra en la siguiente imagen:
+de la medición. De la misma forma, el usuario será capaz de visualizar cada medición en la pantalla OLED conectada a la Raspberry Pi. Si por ejemplo, se hizo clic en el botón de "Humedad", se mostrarán los datos en la tabla y en la pantalla, así como se muestra en la siguiente imagen:
 
 ![pantalla](https://user-images.githubusercontent.com/38736789/120731590-90a23a00-c4a9-11eb-99b8-73bdf04e5e28.PNG)
 
