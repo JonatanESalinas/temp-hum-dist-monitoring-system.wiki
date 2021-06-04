@@ -14,6 +14,24 @@ Jonatan Emanuel Salinas Ávila   A01731815
 
 Sergio Alonso Saldaña Millán    A01731958
 
+**Hardware utilizado**
+* Raspberry Pi 4
+* Pantalla OLED 128x32
+* Sensor DHT11 (Temperatura y Humedad)
+* Sensor ultrasónico HC-SR04
+
 **Guía de uso**
 
-de
+Al ejecutar el programa mediante el comando en la terminal: `python3 mainRiego.py`, es posible observar que se despliega la siguiente interfaz de usuario:
+
+
+
+Al presionar el botón "Temperatura", "Humedad" o "Nivel de agua"; el usuario puede observar que se comienzan a desplegar los datos de dicha variable cada segundo en la tabla de la interfaz, como se muestra en el siguiente ejemplo:
+
+
+La tabla posee tres columnas: La primera en donde se despliega el valor del sensor, la segunda que despliega la fecha, y la tercera que mmuestra la hora
+de la medición. De la misma forma, el usuario será capaz de visualizar cada medición en la pantalla OLED conectada a la Raspberry Pi, así como se muestra en la siguiente imagen:
+
+Si el usuario presiona el botón "Detener", se detendrá el despliegue de los datos, pero los que se hayan desplegado hasta ese momento en la tabla seguirán ahí.
+
+Además de lo anterior, el sistema sube actualiza el dato de cada variable en un dashboard para IoT, de nombre "" cada 10 segundos. El usuario puede acceder a este dashboard visitando el sitio web: [sitio web]. Por lo tanto, es posible ver cada medición en cualquier ligar del mundo a través de internet.
