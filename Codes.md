@@ -70,3 +70,11 @@ Se configura la señal que va a estar siendo utilizada para la medición del sen
 GPIO.setup(pinTrigger, GPIO.OUT)
 GPIO.setup(pinEcho, GPIO.IN)
 ```
+Se crean la bandera utilizada para detener el programa como las variables que serán utilizadas para ser mostradas en blynk cuando todavía no se haya elegido el sensor que se va a estar monitoreando.
+```python
+bandera_detener = False
+ahora_mostrando = -1
+randoNum = -1
+hum = -1
+lev = -1
+```
