@@ -33,6 +33,8 @@ Al presionar el botón "Temperatura", "Humedad" o "Nivel de agua"; el usuario pu
 La tabla posee tres columnas: La primera en donde se despliega el valor del sensor, la segunda que despliega la fecha, y la tercera que mmuestra la hora
 de la medición. De la misma forma, el usuario será capaz de visualizar cada medición en la pantalla OLED conectada a la Raspberry Pi, así como se muestra en la siguiente imagen:
 
+![pantalla](https://user-images.githubusercontent.com/38736789/120731590-90a23a00-c4a9-11eb-99b8-73bdf04e5e28.PNG)
+
 Si el usuario presiona el botón "Detener", se detendrá el despliegue de los datos, pero los que se hayan desplegado hasta ese momento en la tabla seguirán ahí.
 
 Además de lo anterior, el sistema sube actualiza el dato de cada variable en un dashboard para IoT, de nombre "" cada 10 segundos. El usuario puede acceder a este dashboard visitando el sitio web: [sitio web]. Por lo tanto, es posible ver cada medición en cualquier ligar del mundo a través de internet.
