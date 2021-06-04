@@ -21,7 +21,7 @@ import adafruit_dht
 import signal
 import sys
 ```
-Ahora se configuran los GPIO que serán usados para los sensores utilizados para este proyecto:
+Ahora se configura el modo GPIO que será usado para la conexión de los sensores utilizados en este proyecto:
 ```python
 GPIO.setwarnings(True)
 GPIO.setmode(GPIO.BCM)
@@ -32,4 +32,41 @@ pinTrigger = 18
 pinEcho = 24
 dhtDevice = adafruit_dht.DHT11(board.D17, use_pulseio=False)
 oled_reset = digitalio.DigitalInOut(board.D4)
+```
+Se configura el token que será utilizado para comunicarse con el dashboard de la aplicación para celular Blynk:
+```python
+blynk = BlynkLib.Blynk('LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw')
+```
+Ahora se definen los parámetros y variables que serán utilizadas por la pantalla OLED en la cual se desplegarán en tiempo real las mediciones tomadas por el sensor que se este monitoreando en ese momento:
+```python
+i2c = board.I2C()
+oled = adafruit_ssd1306.SSD1306_I2C(WIDTH, HEIGHT, i2c, addr=0x3C, reset=oled_reset)
+```
+Se limpia la pantalla:
+```python
+oled.fill(0)
+oled.show()
+```
+Se crea la variable encargada de la imagen, la cual se va a estar usando para dibujar y desplegar texto en la OLED:
+```python
+image = Image.new("1", (oled.width, oled.height))
+```
+Se crea un objeto que va a ser el encargado de dibujar sobre la imagen previamente creada, y se realizan algunas configuraciones como el tamaño y la fuente de la letra:
+```python
+draw = ImageDraw.Draw(image)
+
+draw.rectangle((0, 0, oled.width, oled.height), outline=0, fill=0)
+
+draw.rectangle(
+    (BORDER, BORDER, oled.width - BORDER - 1, oled.height - BORDER - 1),
+    outline=0,
+    fill=0,
+)
+
+font = ImageFont.load_default()
+```
+Se configura la señal que va a estar siendo utilizada para la medición del sensor de distancia HC-SR04, así como se configuran como salida el trigger y como entrada el echo del mismo sensor.
+```python
+GPIO.setup(pinTrigger, GPIO.OUT)
+GPIO.setup(pinEcho, GPIO.IN)
 ```
