@@ -37,6 +37,6 @@ de la medición. De la misma forma, el usuario será capaz de visualizar cada me
 
 Si el usuario presiona el botón "Detener", se detendrá el despliegue de los datos, pero los que se hayan desplegado hasta ese momento en la tabla seguirán ahí.
 
-Además de lo anterior, el sistema actualiza cada 10 segundos el dato de cada variable en un dashboard para IoT, propio de la app para smartphones "Blynk". Para acceder a esta característica, el usuario debe descargar en su celular la app "Blynk" e ingresar en ella el token: LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
+Además de lo anterior, el sistema actualiza cada 10 segundos el dato de cada variable en un dashboard para IoT, propio de la app para smartphones "Blynk". Para acceder a esta característica, el usuario debe descargar en su celular la app "Blynk" e ingresar en ella el token: `LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw`. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
 
 ![app](https://user-images.githubusercontent.com/38736789/120731832-027a8380-c4aa-11eb-8b4c-b9ae98f82985.jpeg)
