@@ -2,7 +2,7 @@ Bienvenido a la wiki de este repositorio!
 
 **Descripción general**
 
-Este repositorio contiene el código de un sistema de monitoreo de temperatura y humedad de un invernadero. También, monitorea el nivel de agua de un tanque utilizado para el riego de las parcelas del invernadero. Se posee una interfaz en donde el usuario es capaz de seleccionar una de las tres variables: temperatura, humedad o nivel de agua; y dependiendo de la variable seleccionada, los datos leídos del sensor correspondiente son desplegados cada segundo en una tabla de la interfaz, y en una pantalla OLED física. Además, dichos datos son actualizados cada 10 segundo en un dashboard en la nube, para poder ser visualizados en cualquier parte del mundo.
+Este repositorio contiene el código de un sistema de monitoreo de temperatura y humedad de un invernadero. También, monitorea el nivel de agua de un tanque utilizado para el riego de las parcelas del invernadero. Se posee una interfaz en donde el usuario es capaz de seleccionar una de las tres variables: temperatura, humedad o nivel de agua; y dependiendo de la variable seleccionada, los datos leídos del sensor correspondiente son desplegados cada segundo en una tabla de la interfaz, y en una pantalla OLED física. Además, dichos datos son actualizados cada 10 segundo en un dashboard en la aplicación "Blynk", para que estos puedan ser visualizados desde desde la palma de la mano en cualquier parte del mundo.
 
 Este código es el proyecto final de la materia de Arquitectura de Computadoras.
 
@@ -37,4 +37,6 @@ de la medición. De la misma forma, el usuario será capaz de visualizar cada me
 
 Si el usuario presiona el botón "Detener", se detendrá el despliegue de los datos, pero los que se hayan desplegado hasta ese momento en la tabla seguirán ahí.
 
-Además de lo anterior, el sistema sube actualiza el dato de cada variable en un dashboard para IoT, de nombre "" cada 10 segundos. El usuario puede acceder a este dashboard visitando el sitio web: [sitio web]. Por lo tanto, es posible ver cada medición en cualquier ligar del mundo a través de internet.
+Además de lo anterior, el sistema actualiza cada 10 segundos el dato de cada variable en un dashboard para IoT, propio de la app para smartphones "Blynk". Para acceder a esta característica, el usuario debe descargar en su celular la app "Blynk" e ingresar en ella el token: LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
+
+![app](https://user-images.githubusercontent.com/38736789/120731832-027a8380-c4aa-11eb-8b4c-b9ae98f82985.jpeg)
