@@ -21,6 +21,7 @@ Sergio Alonso Saldaña Millán    A01731958
 * Sensor ultrasónico HC-SR04
 
 **Diagrama de conexiones**
+
 Aquí se presentan las conexiones realizadas entre la Raspberry Pi 4, la pantalla OLED y los dos sensores:
 
 ![conexiones](https://user-images.githubusercontent.com/38736789/120869199-85a7e200-c55b-11eb-898c-13473eab4610.jpeg)
