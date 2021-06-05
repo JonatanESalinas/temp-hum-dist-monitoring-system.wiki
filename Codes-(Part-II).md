@@ -260,7 +260,7 @@ La función `detener_muestra_datos` se invoca al presionar el botón "Detener". 
         print("lo puse en: " + str(bandera_detener))
         print("Detener!")
 ```
-La función `main `se ejecuta cuando se escribe `pyhton3 mainRiego.py` en la terminal de la Raspberry Pi. Esta función crea una nueva ventana de la clase `Ui_MonitoreoRiego`, y se muestra al usuario:
+La función `main `se ejecuta cuando se escribe `python3 mainRiego.py` en la terminal de la Raspberry Pi. Esta función crea una nueva ventana de la clase `Ui_MonitoreoRiego`, y se muestra al usuario:
 ```python
 if __name__ == '__main__':
     app = QtWidgets.QApplication([])
