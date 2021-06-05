@@ -31,6 +31,7 @@ En esta sección vamos a hablar sobre los pasos necesarios para configurar el da
 
 <img width="413" alt="Captura de Pantalla 2021-06-04 a la(s) 19 46 48" src="https://user-images.githubusercontent.com/48254222/120874783-e3452a00-c56d-11eb-8c06-a5e7d14332eb.png">
 8. Luego de 10 segundos se reflejará el valor correspondiente en el indicador correspondiente, dependiendo de que sensor estamos monitoreando.
+
 ![IMG_3500](https://user-images.githubusercontent.com/48254222/120874907-69617080-c56e-11eb-97e0-ae8556b89b67.PNG)
 
 
