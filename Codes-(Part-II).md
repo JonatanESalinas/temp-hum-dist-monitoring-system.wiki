@@ -41,8 +41,8 @@ El hilo `hiloTemp` ejecuta la función `insertaDatosTemp`, la cual pone en la ta
                 numRandom = dhtDevice.temperature
             except RuntimeError as error:
                 numRandom = numRandom
-            global randoNum
-            randoNum = numRandom
+            global temp
+            temp = numRandom
             print(numRandom)
 ```
 Luego, el dato de temperatura es enviado a la pantalla OLED para se mostrado al usuario. Además, se obtiene la fecha y hora y se les da formato para
