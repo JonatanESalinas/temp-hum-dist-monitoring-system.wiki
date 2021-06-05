@@ -29,7 +29,7 @@ La función `muestraDatosTemp`, se invoca al presionar el botón de "Temperatura
         hiloTemp = threading.Thread(target=self.insertaDatosTemp)
         hiloTemp.start()
 ```
-El hilo `hiloTemp` ejecuta la función `insertaDatosTemp`, la cual pone en la tabla una nueva fila con un dato nuevo del sensor, cada segundo. Esto se logra con un ciclo while. Dentro del ciclo while, se coloca un try-except para leer el dato de temperatura del sensor, y atrapar cualquier excepción que pueda surgir. El dato leído es colocado en la variable global `randoNum`:
+El hilo `hiloTemp` ejecuta la función `insertaDatosTemp`, la cual pone en la tabla una nueva fila con un dato nuevo del sensor, cada segundo. Esto se logra con un ciclo while. Dentro del ciclo while, se coloca un try-except para leer el dato de temperatura del sensor, y atrapar cualquier excepción que pueda surgir. El dato leído es colocado en la variable global `temp`:
 ```python
     def insertaDatosTemp(self):
         global bandera_detener
