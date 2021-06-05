@@ -1,6 +1,8 @@
 En esta sección vamos a hablar sobre los pasos necesarios para configurar el dashboard de Blynk con el monitor de riego.
 
 1. El primer paso es crear un nuevo proyecto, elegimos el nombre de nuestra preferencia, generic board como dispositivo y wifi como el tipo de conexión.
+![IMG_3493](https://user-images.githubusercontent.com/48254222/120874460-6a919e00-c56c-11eb-9f53-1380b12872e1.PNG)
+
 
 2. Ahora una vez que creamos el proyecto nos asignará un token único y lo enviará al email con el cual nos registramos en la app de Blynk. Ese token tiene que ser escrito en el código de mainRiego para poder conectarse con la interfaz de PyQT.
 
