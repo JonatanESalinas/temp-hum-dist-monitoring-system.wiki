@@ -18,7 +18,7 @@ La función `limpiaTabla`, limpia el contenido de la tabla de datos de la interf
         miSistemaRiego.tablaDatos.clearContents()
         miSistemaRiego.tablaDatos.setRowCount(0)
 ```
-La función `muestraDatosTemp`, se invoca al presionar el botón de "Temperatura". Esta función limpia los dato actuales de la tabla, y crea un nuevo hilo llamado `hiloTemp`:
+La función `muestraDatosTemp`, se invoca al presionar el botón de "Temperatura". Esta función declara una variable global para indicar que se mostrarán datos de temperatura, limpia los dato actuales de la tabla, y crea un nuevo hilo llamado `hiloTemp`:
 ```python
     def muestraDatosTemp(self):
         global ahora_mostrando
