@@ -11,20 +11,21 @@ En esta sección vamos a hablar sobre los pasos necesarios para configurar el da
 
 ![IMG_3495](https://user-images.githubusercontent.com/48254222/120874530-9f9df080-c56c-11eb-8c0b-fb282ca629c7.PNG)
 
-4. Presionamos uno de los displays para configurarlo, le ponemos el nombre correspondiente, y luego seleccionamos el pin virtual al que vamos a conectarlo.
+4. Presionamos uno de los displays para configurarlo, le ponemos el nombre correspondiente y las unidades de medición del sensor correspondiente, y luego seleccionamos el pin virtual al que vamos a conectarlo.
 
 ![IMG_3496](https://user-images.githubusercontent.com/48254222/120874536-a298e100-c56c-11eb-8e3c-ebf235a04e07.PNG)
+
+![IMG_3497](https://user-images.githubusercontent.com/48254222/120874540-a593d180-c56c-11eb-8e4f-5e3ed021d349.PNG)
 
 5. Luego elegimos el lapso de tiempo que queremos que este registrando la medida del sensor correspondiente Blynk. 
 
 
 ![IMG_3498](https://user-images.githubusercontent.com/48254222/120874543-a88ec200-c56c-11eb-90be-629982ae9be9.PNG)
-![IMG_3497](https://user-images.githubusercontent.com/48254222/120874540-a593d180-c56c-11eb-8e4f-5e3ed021d349.PNG)
 
 6. Tendremos una interfaz similar a esta, luego de haber repetido los pasos 4 y 5, para los tres indicadores.
 
+![IMG_3499](https://user-images.githubusercontent.com/48254222/120874547-aa588580-c56c-11eb-9641-6af33d495f4c.PNG)
 
 7. Una vez que hayamos corrido el mainRiego.py podremos darle en la flecha de "play" en la esquina superior derecha de la pantalla y se establecerá la conexión con nuestro monitor de riego.
 
-![IMG_3499](https://user-images.githubusercontent.com/48254222/120874547-aa588580-c56c-11eb-9641-6af33d495f4c.PNG)
 ![IMG_3500](https://user-images.githubusercontent.com/48254222/120874552-ae84a300-c56c-11eb-81d2-bfd78c029fd4.PNG)
