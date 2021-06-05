@@ -49,6 +49,6 @@ Además del despliegue de los datos en la interfaz de usuario, el sistema actual
 
 ![blynk_logo](https://user-images.githubusercontent.com/38736789/120869998-6611b900-c55d-11eb-81ba-aab97569adc3.png)
 
-Una vez descargada, debe ingresar en ella el token: `LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw`. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
+Una vez descargada, debe utilizar el token: `LZQUvA7lj5kncfTqvwxKdU4IW2r55Vgw` para enlazar el código con el dashboard. Una vez hecho esto, es posible ahora ver cada actualización de las mediciones (en un intervalo de 10 segundos) desde el celular, como se muestra en la imagen:
 
 ![app](https://user-images.githubusercontent.com/38736789/120731832-027a8380-c4aa-11eb-8b4c-b9ae98f82985.jpeg)
