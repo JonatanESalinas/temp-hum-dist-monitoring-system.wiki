@@ -26,9 +26,9 @@ En esta sección vamos a hablar sobre los pasos necesarios para configurar el da
 
 ![IMG_3499](https://user-images.githubusercontent.com/48254222/120874547-aa588580-c56c-11eb-9641-6af33d495f4c.PNG)
 
-7. Una vez que hayamos corrido el mainRiego.py podremos darle en la flecha de "play" en la esquina superior derecha de la pantalla y se establecerá la conexión con nuestro monitor de riego.
+7. Una vez que hayamos corrido el mainRiego.py podremos darle en la flecha de "play" en la esquina superior derecha de la pantalla y se establecerá la conexión con nuestro monitor de riego. Se inicializan los indicadores en -1.
 <img width="412" alt="Captura de Pantalla 2021-06-04 a la(s) 19 48 25" src="https://user-images.githubusercontent.com/48254222/120874780-e0e2d000-c56d-11eb-8813-b0c966e56fe9.png">
-Se inicializan los indicadores en -1.
+
 <img width="413" alt="Captura de Pantalla 2021-06-04 a la(s) 19 46 48" src="https://user-images.githubusercontent.com/48254222/120874783-e3452a00-c56d-11eb-8c06-a5e7d14332eb.png">
 8. Luego de 10 segundos se reflejará el valor correspondiente en el indicador correspondiente, dependiendo de que sensor estamos monitoreando.
-![IMG_3500](https://user-images.githubusercontent.com/48254222/120874552-ae84a300-c56c-11eb-81d2-bfd78c029fd4.PNG)
+
