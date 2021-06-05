@@ -65,8 +65,14 @@ draw.rectangle(
 
 font = ImageFont.load_default()
 ```
-Se configura la señal que va a estar siendo utilizada para la medición del sensor de distancia HC-SR04, así como se configuran como salida el trigger y como entrada el echo del mismo sensor.
+Se configura la señal que va a estar siendo utilizada para la medición del sensor de distancia HC-SR04, así como se configuran como salida el trigger y como entrada el echo del mismo sensor. Cabe mencionar, que se define una función "close" encargada de limpiar los GPIO's.
 ```python
+def close(signal, frame):
+	print("\nTurning off ultrasonic distance detection...\n")
+	GPIO.cleanup() 
+	sys.exit(0)
+
+signal.signal(signal.SIGINT, close)
 GPIO.setup(pinTrigger, GPIO.OUT)
 GPIO.setup(pinEcho, GPIO.IN)
 ```
@@ -77,4 +83,28 @@ ahora_mostrando = -1
 randoNum = -1
 hum = -1
 lev = -1
+```
+Se declaran los pines virtuales que van a ser usados para recibir la información en el dashboard de Blynk, así como se asignan a estos la variable correspondiente:
+```python
+# Register Virtual Pin
+@blynk.VIRTUAL_READ(2)
+# Register Virtual Pin
+@blynk.VIRTUAL_READ(3)
+# Register Virtual Pin
+@blynk.VIRTUAL_READ(4)
+def my_read_handler():
+     global temp
+     blynk.virtual_write(2, temp)
+     global hum
+     blynk.virtual_write(3, hum)
+     global lev
+     blynk.virtual_write(4, lev)
+````
+Finalmente se define una función encargada de establecer la conexión con Blynk: 
+```python
+
+def subir_datos_dashboard():
+    print("started!")
+    while True:
+        blynk.run()
 ```
