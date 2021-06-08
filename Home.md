@@ -1,5 +1,6 @@
 Bienvenido a la wiki de este repositorio!
-
+**Video Demostrativo del proyecto**
+https://www.youtube.com/watch?v=ZwKv2e-bWCQ
 **Descripción general**
 
 Este repositorio contiene el código de un sistema de monitoreo de temperatura y humedad de un invernadero. También, monitorea el nivel de agua de un tanque utilizado para el riego de las parcelas del invernadero. Se posee una interfaz en donde el usuario es capaz de seleccionar una de las tres variables: temperatura, humedad o nivel de agua; y dependiendo de la variable seleccionada, los datos leídos del sensor correspondiente son desplegados cada segundo en una tabla de la interfaz, y en una pantalla OLED física. Además, dichos datos son actualizados cada 10 segundos en un dashboard en la aplicación "Blynk", para que estos puedan ser visualizados desde la palma de la mano en cualquier parte del mundo.
